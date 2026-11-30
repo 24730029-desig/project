@@ -937,3 +937,7 @@ body,.app,.view,#v-home,#v-my,#v-list,.sheet,.bar,.top{background:var(--bg)!impo
 /* 분야·응시자격 칸이 너무 작아져 눌리지 않던 문제: 최소 너비 + 같은 비율로 줄어들기 */
 .ftabs .ftab[data-k=field],.ftabs .ftab[data-k=elig]{flex:1 1 0!important;min-width:82px;max-width:max-content}
 .ftabs .ftab[data-k=diff]{min-width:58px}
+.pk>.ag-row:first-child{border-top:0!important;padding-top:4px}
+
+/* D-DAY(임박) 카드: 장식 원(::after)의 고정 크기 때문에 작은 네모 테두리가 생기던 문제 → 카드 전체를 감싸는 테두리로 */
+.box.hero.crit::after{left:0;top:0;right:0;bottom:0;width:auto;height:auto;border:0}

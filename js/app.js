@@ -145,7 +145,7 @@ function heroH(s,c,multi){
 
 function renderHome(){
   const TP=getT().map(s=>({s,c:byId(tId(s))})).filter(x=>x.c).sort((a,b)=>tKey(a)-tKey(b)),T=TP.map(x=>x.c);
-  let h=`<div class="gr"><div class="gr-t"><h1>취업 준비의 시작,<br>자격증부터</h1><p>나에게 필요한 자격증을<br>쉽고 빠르게 찾아보세요</p></div><svg class="gr-art" viewBox="0 0 150 120" aria-hidden="true"><ellipse cx="78" cy="92" rx="62" ry="22" style="fill:var(--ml)"/><path d="M40 62l38-17 38 17-38 17z" style="fill:var(--m)"/><path d="M58 73v14c0 6 40 6 40 0V73l-20 9z" style="fill:var(--md)"/><path d="M110 66v20" style="stroke:var(--m2)" stroke-width="3" stroke-linecap="round"/><circle cx="110" cy="90" r="4" style="fill:var(--m2)"/><rect x="82" y="88" width="46" height="14" rx="7" fill="#fff" style="stroke:var(--ml2)" stroke-width="2"/><path d="M122 88v14" stroke="#F89494" stroke-width="3"/><path d="M126 30l6-9M134 38l9-4M118 24l2-9" style="stroke:var(--m2)" stroke-width="3" stroke-linecap="round"/></svg></div>`;
+  let h=`<div class="gr"><div class="gr-t"><h1>취업 준비의 시작,<br><span class="hl">자격증부터</span></h1><p>나에게 필요한 자격증을<br>쉽고 빠르게 찾아보세요</p></div><svg class="gr-art" viewBox="0 0 150 120" aria-hidden="true"><ellipse cx="78" cy="92" rx="62" ry="22" style="fill:var(--ml)"/><path d="M40 62l38-17 38 17-38 17z" style="fill:var(--m)"/><path d="M58 73v14c0 6 40 6 40 0V73l-20 9z" style="fill:var(--md)"/><path d="M110 66v20" style="stroke:var(--m2)" stroke-width="3" stroke-linecap="round"/><circle cx="110" cy="90" r="4" style="fill:var(--m2)"/><rect x="82" y="88" width="46" height="14" rx="7" fill="#fff" style="stroke:var(--ml2)" stroke-width="2"/><path d="M122 88v14" stroke="#F89494" stroke-width="3"/><path d="M126 30l6-9M134 38l9-4M118 24l2-9" style="stroke:var(--m2)" stroke-width="3" stroke-linecap="round"/></svg></div>`;
   
   // 1. 내 목표 D-Day
   h+=`<div class="sec" style="margin-top:14px">`;
@@ -161,7 +161,7 @@ function renderHome(){
   // 3 & 4. 임박 시험 및 인기 자격증 리스트
   if(S.status==='ready'&&S.certs.length){
     const urgent=S.certs.slice().sort((a,b)=>dayOf(a)-dayOf(b)).slice(0,4);
-    h+=`<div class="sec"><div class="row sp"><div class="t">원서 접수 임박 시험</div><button class="sub" data-act="quick" data-v="" style="text-decoration:underline">전체보기</button></div><div class="sec-list" style="margin-top:8px">${urgent.map(c=>cardH(c)).join('')}</div></div>`;
+    h+=`<div class="sec"><div class="row sp"><div class="t">원서 접수 임박 시험</div><button class="sub" data-act="quick" data-v="" style="color:var(--mt);font-weight:700">전체보기 ›</button></div><div class="sec-list" style="margin-top:8px">${urgent.map(c=>cardH(c)).join('')}</div></div>`;
 
     const popular=S.certs.slice().sort((a,b)=>popRank(a)-popRank(b)).slice(0,5);
     h+=`<div class="sec"><div class="t">지금 가장 인기있는 자격증</div><div class="rk-list">${popular.map((c,i)=>`<button class="rk-row" data-act="open" data-id="${c.id}"><span class="rk-n">${i+1}</span><span class="rk-t">${c.name}</span><span class="rkd">${dLabel(c)}</span></button>`).join('')}</div></div>`;
@@ -329,7 +329,7 @@ document.addEventListener('input',e=>{const t=e.target;if(t.dataset&&t.dataset.n
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&S.settings){S.settings=false;renderSettings();return}if(e.key==='Escape'&&S.modal){S.modal=null;renderModal()}});
 
 // pages/ 폴더의 화면 HTML을 불러온 뒤 앱을 시작합니다. (home → v-home, search → v-list, my → v-my)
-const THEMES={mint:{n:'민트',d:'지금 쓰는 차분한 민트'},green:{n:'그린',d:'처음 만든 진한 초록'},blue:{n:'블루',d:'코발트 블루 + 차콜'}};
+const THEMES={mint:{n:'민트',d:'부드러운 청록 + 코랄 포인트'},green:{n:'그린',d:'진하고 안정적인 딥 그린'},blue:{n:'블루',d:'코발트 블루 + 차콜'}};
 const getTheme=()=>{try{return localStorage.getItem('theme')}catch(e){return null}};
 function applyTheme(t){if(!THEMES[t])t='mint';document.documentElement.dataset.theme=t;try{localStorage.setItem('theme',t)}catch(e){}const m=document.querySelector('meta[name=theme-color]');if(m)m.content=t==='green'?'#F7FAFC':t==='blue'?'#F5F7FA':'#F7FAFA'}
 applyTheme(getTheme());

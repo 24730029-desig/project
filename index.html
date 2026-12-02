@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#F7FAFA">
 <title>PassPick · 자격증 시험 조건 탐색</title>
-<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 108'%3E%3Cpath d='M22 36C22 26.0589 30.0589 18 40 18H44V64H22V36Z' fill='%233F8E92'/%3E%3Cpath fill-rule='evenodd' clip-rule='evenodd' d='M22 36C22 26.0589 30.0589 18 40 18H56C72.5685 18 86 31.4315 86 48C86 64.5685 72.5685 78 56 78H39V92C39 96.6944 35.1944 100.5 30.5 100.5C25.8056 100.5 22 96.6944 22 92V36ZM39 35V61H56C63.1797 61 69 55.1797 69 48C69 40.8203 63.1797 35 56 35H39Z' fill='%236FB6BA'/%3E%3Cpath d='M85 4L88.2 12.8L97 16L88.2 19.2L85 28L81.8 19.2L73 16L81.8 12.8L85 4Z' fill='%23F89494'/%3E%3C/svg%3E">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23F7FAFA'/%3E%3Ctext x='7' y='44' font-family='sans-serif' font-weight='900' font-size='32' fill='%23182320'%3EP%3C/text%3E%3Cpolygon points='33,14 38,14 29,50 24,50' fill='%23F89494'/%3E%3Ctext x='36' y='44' font-family='sans-serif' font-weight='900' font-size='32' fill='%232E6E5F'%3EP%3C/text%3E%3C/svg%3E">
 <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
 <link rel="stylesheet" href="css/style.css">
 </head>
@@ -14,13 +14,9 @@
   <div class="top">
     <button id="gear" class="gear" data-act="gear" aria-label="설정" hidden><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3.2"/><path d="M19.4 13.5a7.7 7.7 0 0 0 0-3l2-1.5-2-3.4-2.4 1a7.6 7.6 0 0 0-2.6-1.5L14 2.5h-4l-.4 2.6a7.6 7.6 0 0 0-2.6 1.5l-2.4-1-2 3.4 2 1.5a7.7 7.7 0 0 0 0 3l-2 1.5 2 3.4 2.4-1a7.6 7.6 0 0 0 2.6 1.5l.4 2.6h4l.4-2.6a7.6 7.6 0 0 0 2.6-1.5l2.4 1 2-3.4z"/></svg></button>
     <div class="eyebrow">CERTIFICATE PLANNER</div>
-    <div class="brand">
-      <svg width="26" height="26" viewBox="0 0 32 32" fill="none" aria-hidden="true" style="flex:0 0 auto">
-        <path d="M16 2.5L19.4 5.2L23.8 4.8L25.4 8.9L29.2 11L28.4 15.3L30.5 19.2L27.4 22.3L27.1 26.7L22.8 27.6L19.9 30.8L16 29.1L12.1 30.8L9.2 27.6L4.9 26.7L4.6 22.3L1.5 19.2L3.6 15.3L2.8 11L6.6 8.9L8.2 4.8L12.6 5.2L16 2.5Z" fill="var(--m)"/>
-        <path d="M10.8 16.3L14.3 19.8L21.5 12.4" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-  </svg>
-  <span class="b1">Pass</span><span class="b2">Pick</span>
-</div>
+    <div class="brand" style="display:inline-flex; align-items:center; font-family:'Pretendard',sans-serif; font-size:24px; font-weight:900; letter-spacing:-0.045em; line-height:1;">
+      <span style="color:var(--tx, #182320); transition:color 0.25s ease;">Pass</span><span style="display:inline-block; width:4px; height:22px; background:var(--co); transform:skewX(-18deg); margin:0 3.5px; border-radius:0.5px; transition:background 0.25s ease;"></span><span style="color:var(--m); transition:color 0.25s ease;">Pick</span>
+    </div>
   </div>
   <main id="pages"></main>
   <nav class="nav">

@@ -5,13 +5,25 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#F7FAFA">
 <title>PassPick · 자격증 시험 조건 탐색</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 108'%3E%3Cpath d='M22 36C22 26.0589 30.0589 18 40 18H44V64H22V36Z' fill='%233F8E92'/%3E%3Cpath fill-rule='evenodd' clip-rule='evenodd' d='M22 36C22 26.0589 30.0589 18 40 18H56C72.5685 18 86 31.4315 86 48C86 64.5685 72.5685 78 56 78H39V92C39 96.6944 35.1944 100.5 30.5 100.5C25.8056 100.5 22 96.6944 22 92V36ZM39 35V61H56C63.1797 61 69 55.1797 69 48C69 40.8203 63.1797 35 56 35H39Z' fill='%236FB6BA'/%3E%3Cpath d='M85 4L88.2 12.8L97 16L88.2 19.2L85 28L81.8 19.2L73 16L81.8 12.8L85 4Z' fill='%23F89494'/%3E%3C/svg%3E">
 <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 <div class="app">
-  <div class="top"><button id="gear" class="gear" data-act="gear" aria-label="설정" hidden><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3.2"/><path d="M19.4 13.5a7.7 7.7 0 0 0 0-3l2-1.5-2-3.4-2.4 1a7.6 7.6 0 0 0-2.6-1.5L14 2.5h-4l-.4 2.6a7.6 7.6 0 0 0-2.6 1.5l-2.4-1-2 3.4 2 1.5a7.7 7.7 0 0 0 0 3l-2 1.5 2 3.4 2.4-1a7.6 7.6 0 0 0 2.6 1.5l.4 2.6h4l.4-2.6a7.6 7.6 0 0 0 2.6-1.5l2.4 1 2-3.4z"/></svg></button><div class="eyebrow">CERTIFICATE PLANNER</div><div class="brand"><span class="b1">Pass</span><span class="b2">Pick</span></div></div>
-  <main id="pages"></main> <!-- pages/*.html 화면이 여기에 들어옵니다 -->
+  <div class="top">
+    <button id="gear" class="gear" data-act="gear" aria-label="설정" hidden><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3.2"/><path d="M19.4 13.5a7.7 7.7 0 0 0 0-3l2-1.5-2-3.4-2.4 1a7.6 7.6 0 0 0-2.6-1.5L14 2.5h-4l-.4 2.6a7.6 7.6 0 0 0-2.6 1.5l-2.4-1-2 3.4 2 1.5a7.7 7.7 0 0 0 0 3l-2 1.5 2 3.4 2.4-1a7.6 7.6 0 0 0 2.6 1.5l.4 2.6h4l.4-2.6a7.6 7.6 0 0 0 2.6-1.5l2.4 1 2-3.4z"/></svg></button>
+    <div class="eyebrow">CERTIFICATE PLANNER</div>
+    <div class="brand">
+      <svg class="brand-logo" viewBox="0 0 100 108" fill="none" aria-hidden="true">
+        <path d="M22 36C22 26.0589 30.0589 18 40 18H44V64H22V36Z" fill="var(--md)"/>
+        <path fill-rule="evenodd" clip-rule="evenodd" d="M22 36C22 26.0589 30.0589 18 40 18H56C72.5685 18 86 31.4315 86 48C86 64.5685 72.5685 78 56 78H39V92C39 96.6944 35.1944 100.5 30.5 100.5C25.8056 100.5 22 96.6944 22 92V36ZM39 35V61H56C63.1797 61 69 55.1797 69 48C69 40.8203 63.1797 35 56 35H39Z" fill="var(--m)"/>
+        <path d="M85 4L88.2 12.8L97 16L88.2 19.2L85 28L81.8 19.2L73 16L81.8 12.8L85 4Z" fill="var(--co)"/>
+      </svg>
+      <span class="b1">Pass</span><span class="b2">Pick</span>
+    </div>
+  </div>
+  <main id="pages"></main>
   <nav class="nav">
     <button data-act="nav" data-v="home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11l8-6.5 8 6.5v8a1 1 0 0 1-1 1h-4.5v-5.5h-5V20H5a1 1 0 0 1-1-1z"/></svg><span>홈</span></button>
     <button data-act="nav" data-v="list"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg><span>검색</span></button>
@@ -23,7 +35,7 @@
   <div id="cmp"></div>
 </div>
 
-<!-- Firebase SDK & 설정 -->
+
 <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js"></script>
 <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-auth-compat.js"></script>
 <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore-compat.js"></script>

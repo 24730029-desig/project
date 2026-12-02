@@ -143,51 +143,16 @@ function heroH(s,c,multi){
     ${badgesH(c,true)}
   </button>`}
 
-function getHeroArt() {
-  const arts = [
+function getHeroArt(){
+  const arts=[
     // 1. 합격 인증 자격증 카드 + 체크 배지
-    `<svg class="gr-art" viewBox="0 0 150 120" aria-hidden="true">
-      <ellipse cx="78" cy="92" rx="62" ry="22" style="fill:var(--ml)"/>
-      <path d="M126 30l6-9M134 38l9-4M118 24l2-9" style="stroke:var(--m2)" stroke-width="3" stroke-linecap="round"/>
-      <rect x="34" y="34" width="82" height="54" rx="11" fill="#fff" style="stroke:var(--m)" stroke-width="3.2"/>
-      <rect x="44" y="45" width="22" height="26" rx="5" style="fill:var(--ml)"/>
-      <circle cx="55" cy="54" r="4.5" style="fill:var(--m)"/>
-      <path d="M47 67c1.5-4 4.5-5.5 8-5.5s6.5 1.5 8 5.5" style="fill:var(--m)"/>
-      <rect x="73" y="48" width="30" height="5.5" rx="2.75" style="fill:var(--md)"/>
-      <rect x="73" y="59" width="20" height="4.5" rx="2.25" style="fill:var(--ml2)"/>
-      <circle cx="109" cy="82" r="16" style="fill:var(--co)"/>
-      <path d="M102.5 82.3l4.5 4.5 9-9" stroke="#fff" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
-    </svg>`,
-
+    `<svg class="gr-art" viewBox="0 0 150 120" aria-hidden="true"><ellipse cx="78" cy="92" rx="62" ry="22" style="fill:var(--ml)"/><path d="M126 30l6-9M134 38l9-4M118 24l2-9" style="stroke:var(--m2)" stroke-width="3" stroke-linecap="round"/><rect x="34" y="34" width="82" height="54" rx="11" fill="#fff" style="stroke:var(--m)" stroke-width="3.2"/><rect x="44" y="45" width="22" height="26" rx="5" style="fill:var(--ml)"/><circle cx="55" cy="54" r="4.5" style="fill:var(--m)"/><path d="M47 67c1.5-4 4.5-5.5 8-5.5s6.5 1.5 8 5.5" style="fill:var(--m)"/><rect x="73" y="48" width="30" height="5.5" rx="2.75" style="fill:var(--md)"/><rect x="73" y="59" width="20" height="4.5" rx="2.25" style="fill:var(--ml2)"/><circle cx="109" cy="82" r="16" style="fill:var(--co)"/><path d="M102.5 82.3l4.5 4.5 9-9" stroke="#fff" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>`,
     // 2. D-Day 시험 일정 플래너 캘린더
-    `<svg class="gr-art" viewBox="0 0 150 120" aria-hidden="true">
-      <ellipse cx="78" cy="92" rx="62" ry="22" style="fill:var(--ml)"/>
-      <path d="M126 30l6-9M134 38l9-4M118 24l2-9" style="stroke:var(--m2)" stroke-width="3" stroke-linecap="round"/>
-      <rect x="40" y="32" width="72" height="60" rx="11" fill="#fff" style="stroke:var(--m)" stroke-width="3.2"/>
-      <path d="M40 43c0-6.1 4.9-11 11-11h50c6.1 0 11 4.9 11 11v7H40v-7z" style="fill:var(--m)"/>
-      <path d="M58 26v11M94 26v11" style="stroke:var(--md)" stroke-width="4" stroke-linecap="round"/>
-      <circle cx="57" cy="62" r="3.2" style="fill:var(--ml2)"/>
-      <circle cx="76" cy="62" r="3.2" style="fill:var(--ml2)"/>
-      <circle cx="95" cy="62" r="3.2" style="fill:var(--ml2)"/>
-      <circle cx="57" cy="77" r="3.2" style="fill:var(--ml2)"/>
-      <circle cx="88" cy="76" r="13.5" style="fill:var(--co)"/>
-      <path d="M82.5 76.2l3.8 3.8 7.5-7.5" stroke="#fff" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
-    </svg>`,
-
+    `<svg class="gr-art" viewBox="0 0 150 120" aria-hidden="true"><ellipse cx="78" cy="92" rx="62" ry="22" style="fill:var(--ml)"/><path d="M126 30l6-9M134 38l9-4M118 24l2-9" style="stroke:var(--m2)" stroke-width="3" stroke-linecap="round"/><rect x="40" y="32" width="72" height="60" rx="11" fill="#fff" style="stroke:var(--m)" stroke-width="3.2"/><path d="M40 43c0-6.1 4.9-11 11-11h50c6.1 0 11 4.9 11 11v7H40v-7z" style="fill:var(--m)"/><path d="M58 26v11M94 26v11" style="stroke:var(--md)" stroke-width="4" stroke-linecap="round"/><circle cx="57" cy="62" r="3.2" style="fill:var(--ml2)"/><circle cx="76" cy="62" r="3.2" style="fill:var(--ml2)"/><circle cx="95" cy="62" r="3.2" style="fill:var(--ml2)"/><circle cx="57" cy="77" r="3.2" style="fill:var(--ml2)"/><circle cx="88" cy="76" r="13.5" style="fill:var(--co)"/><path d="M82.5 76.2l3.8 3.8 7.5-7.5" stroke="#fff" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>`,
     // 3. 조건 탐색 돋보기 & 합격 체크 서류
-    `<svg class="gr-art" viewBox="0 0 150 120" aria-hidden="true">
-      <ellipse cx="78" cy="92" rx="62" ry="22" style="fill:var(--ml)"/>
-      <path d="M126 30l6-9M134 38l9-4M118 24l2-9" style="stroke:var(--m2)" stroke-width="3" stroke-linecap="round"/>
-      <rect x="38" y="30" width="66" height="64" rx="11" fill="#fff" style="stroke:var(--m)" stroke-width="3.2"/>
-      <rect x="50" y="44" width="34" height="5.5" rx="2.75" style="fill:var(--md)"/>
-      <rect x="50" y="55" width="24" height="4.5" rx="2.25" style="fill:var(--ml2)"/>
-      <rect x="50" y="65" width="28" height="4.5" rx="2.25" style="fill:var(--ml2)"/>
-      <circle cx="94" cy="70" r="18" style="fill:var(--ml); stroke:var(--m)" stroke-width="3.6"/>
-      <path d="M87 70.3l4.8 4.8 9.6-9.6" style="stroke:var(--co)" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
-      <path d="M108 84l11 11" style="stroke:var(--md)" stroke-width="5" stroke-linecap="round"/>
-    </svg>`
+    `<svg class="gr-art" viewBox="0 0 150 120" aria-hidden="true"><ellipse cx="78" cy="92" rx="62" ry="22" style="fill:var(--ml)"/><path d="M126 30l6-9M134 38l9-4M118 24l2-9" style="stroke:var(--m2)" stroke-width="3" stroke-linecap="round"/><rect x="38" y="30" width="66" height="64" rx="11" fill="#fff" style="stroke:var(--m)" stroke-width="3.2"/><rect x="50" y="44" width="34" height="5.5" rx="2.75" style="fill:var(--md)"/><rect x="50" y="55" width="24" height="4.5" rx="2.25" style="fill:var(--ml2)"/><rect x="50" y="65" width="28" height="4.5" rx="2.25" style="fill:var(--ml2)"/><circle cx="94" cy="70" r="18" style="fill:var(--ml); stroke:var(--m)" stroke-width="3.6"/><path d="M87 70.3l4.8 4.8 9.6-9.6" style="stroke:var(--co)" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round" fill="none"/><path d="M108 84l11 11" style="stroke:var(--md)" stroke-width="5" stroke-linecap="round"/></svg>`
   ];
-  return arts[Math.floor(Math.random() * arts.length)];
+  return arts[Math.floor(Math.random()*arts.length)];
 }
 
 function renderHome(){
@@ -302,111 +267,106 @@ function renderModal(){const m=S.modal,el=$('#modal');if(!m){el.innerHTML='';ret
 function renderRec(){const el=$('#v-rec');if(!el)return;
   const seg=`<div class="seg"><button class="${S.recTab==='job'?'on':''}" data-act="rectab" data-v="job">직무별</button><button class="${S.recTab==='age'?'on':''}" data-act="rectab" data-v="age">나이대별</button></div>`;
   if(S.recTab==='job'){el.innerHTML=seg+`<div class="rec-h"><h2>직무별 추천 패키지</h2><p>진로에 맞는 자격증 묶음을 한 번에 준비중으로 담아 보세요.</p></div><div class="sec" style="margin-top:0"><div class="pk-list">${PK.map((p,i)=>{const T0=getT(),all=p.ids.every(id=>T0.some(x=>tId(x)===id));return `<div class="pk"><b>${p.n}</b><small>${p.d}</small><div class="pk-c">${p.ids.map(id=>`<span>${(byId(id)||{}).name||''}</span>`).join('')}</div><button class="btn ${all?'ln':'pr'}" data-act="pkadd" data-i="${i}" ${all?'disabled':''}>${all?'✓ 모두 준비중에 담았어요':'한 번에 준비중에 담기'}</button></div>`}).join('')}</div></div>`;return}
-  const a=AGES[S.age]||AGES[0],T0=getT(),allA=a.it.every(([id])=>T0.some(x=>tId(x)===id));
-  el.innerHTML=seg+`<div class="chips" style="margin-bottom:12px">${AGES.map((x,i)=>`<button class="chip${S.age===i?' on':''}" data-act="age" data-i="${i}">${x.k}</button>`).join('')}</div><div class="rec-h"><h2>${a.n}</h2><p>${a.d}</p></div><div class="sec" style="margin-top:0"><div class="sec-list">${a.it.map(([id,why])=>{const c=byId(id);if(!c)return '';return `<button class="card" data-act="open" data-id="${c.id}"><div class="row sp"><span class="t cert-name">${c.name}</span><span class="card-status"><span class="schedule-tag ${statusClass(c)}">${scheduleLabel(c)}</span>${dDayLabel(c)?`<span class="dd">${dDayLabel(c)}</span>`:''}</span></div><div class="meta">${why}</div></button>`}).join('')}</div><button class="btn ${allA?'ln':'pr'}" style="margin-top:12px;width:100%" data-act="ageadd" data-i="${S.age}" ${allA?'disabled':''}>${allA?'✓ 모두 준비중에 담았어요':'이 시기 추천 자격증 한 번에 담기'}</button></div>`}
+  const g=AGES[S.age],T0=getT(),all=g.it.every(([id])=>T0.some(x=>tId(x)===id));
+  el.innerHTML=seg+`<div class="rec-h"><h2>나이대별 추천</h2><p>지금 단계에 맞는 자격증을 골라 보세요.</p></div><div class="chips ag-chips">${AGES.map((a,i)=>`<button class="chip${i===S.age?' on':''}" data-act="agepick" data-i="${i}">${a.k}</button>`).join('')}</div>
+  <div class="pk">${g.it.map(([id,why])=>{const c=byId(id);return c?`<button class="ag-row" data-act="open" data-id="${id}"><span class="ag-t"><b>${c.name}</b><small>${why}</small></span><span class="dp-d">${dLabel(c)||'상시'}</span></button>`:''}).join('')}<button class="btn ${all?'ln':'pr'}" data-act="agadd" ${all?'disabled':''} style="margin-top:12px">${all?'✓ 모두 준비중에 담았어요':'이 단계 자격증 한 번에 담기'}</button></div>`}
+function refresh(){renderHome();renderMy();renderRec()}
+function save(){const m=S.modal,c=byId(m.id),T=getT().filter(s=>tId(s)!==c.id),nr=nextR(c);
+  const key=m.custom?'d='+m.custom:nr?(m.roundId||nr.roundId):'none';
+  T.push(c.id+':'+key);setT(T);const st=getS();if(!st[c.id]){st[c.id]='준비중';setS(st)}}
+let tt;function toast(t){S.toast=t;clearTimeout(tt);tt=setTimeout(()=>{S.toast='';renderModal()},2800)}
 
-function renderCmp(){const el=$('#cmp');if(!el)return;
-  if(!S.cmp.open){el.innerHTML='';return}
-  const [a,b]=S.cmp.ids.map(byId);if(!a||!b){el.innerHTML='';return}
-  const row=(k,va,vb)=>`<tr><th>${k}</th><td>${va}</td><td>${vb}</td></tr>`;
-  el.innerHTML=`<div class="dp" role="dialog" aria-label="자격증 비교"><div class="dp-top"><button data-act="cmpclose" aria-label="뒤로"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button><b>자격증 비교</b></div><div class="dp-body"><table class="cmptbl"><thead><tr><th>항목</th><th>${a.name}</th><th>${b.name}</th></tr></thead><tbody>${row('분야',`${a.field} › ${a.sub}`,`${b.field} › ${b.sub}`)}${row('일정 구분',scheduleLabel(a),scheduleLabel(b))}${row('다음 시험일',nextR(a)?`${nextR(a).examDate} (${D(dayOf(a))})`:'미정',nextR(b)?`${nextR(b).examDate} (${D(dayOf(b))})`:'미정')}${row('응시자격',a.eligibility,b.eligibility)}${row('난이도',dots(a.difficulty),dots(b.difficulty))}${row('응시료',won(a.fee),won(b.fee))}</tbody></table></div></div>`}
-
-function renderSettings(){const el=$('#settings');if(!el)return;
-  if(!S.settingsOpen){el.innerHTML='';return}
-  const cur=lsGet('theme','mint');
-  const opts=[['mint','민트','부드러운 청록 + 코랄 포인트',['#6FB6BA','#DDF2F1','#F89494']],['green','그린','진하고 안정적인 딥 그린',['#2E6E5F','#6EA393','#B7DCD3']],['blue','블루','코발트 블루 + 차콜',['#4169E1','#7895E8','#D6E0FA']]];
-  el.innerHTML=`<div class="dp" role="dialog" aria-label="설정"><div class="dp-top"><button data-act="gearclose" aria-label="뒤로"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button><b>설정</b></div><div class="dp-body"><div class="dc"><b class="dh">테마 색상</b>${opts.map(([k,n,d,cols])=>`<button class="th-row${cur===k?' on':''}" data-act="theme" data-v="${k}"><span class="th-sw">${cols.map(c=>`<i style="background:${c}"></i>`).join('')}</span><span class="th-t"><b>${n}</b><small>${d}</small></span>${cur===k?'<span class="th-ck">✓</span>':''}</button>`).join('')}</div></div></div>`}
-
-function applyTheme(t){document.documentElement.dataset.theme=t||'mint';lsSet('theme',t||'mint')}
-
-function toast(msg){S.toast=msg;renderModal();clearTimeout(S._tt);S._tt=setTimeout(()=>{S.toast='';renderModal()},2200)}
-
-function refresh(){renderHome();renderList();renderRec();renderMy();renderModal();renderCmp();renderSettings()}
-
-function setTab(v){
-  S.scroll[S.tab]=window.scrollY;
-  S.tab=v;
-  document.querySelectorAll('.view').forEach(x=>x.hidden=x.id!=='v-'+v);
+function nav(v){const cur=document.querySelector('.view:not([hidden])');if(cur)S.scroll[S.tab]=cur.scrollTop;S.tab=v;const g=$('#gear');if(g)g.hidden=v!=='my';if(v==='home')S.homeAnim=true;
+  document.querySelectorAll('.view').forEach(e=>e.hidden=e.id!=='v-'+v);
   document.querySelectorAll('.nav button').forEach(b=>b.classList.toggle('on',b.dataset.v===v));
-  const gear=$('#gear');if(gear)gear.hidden=v!=='my';
-  if(v==='home')S.homeAnim=true;
-  refresh();
-  window.scrollTo(0,S.scroll[v]||0);
-}
+  if(v==='home')renderHome();if(v==='my')renderMy();if(v==='rec')renderRec();$('#v-'+v).scrollTop=S.scroll[v]||0}
 
-function init(){
-  applyTheme(lsGet('theme','mint'));
-  $('#pages').innerHTML=`<section id="v-home" class="view"></section><section id="v-list" class="view" hidden><div class="sbox"><input id="q" type="search" placeholder="자격증 이름으로 검색" aria-label="자격증 검색"></div><div id="lb"></div></section><section id="v-rec" class="view" hidden></section><section id="v-my" class="view" hidden></section>`;
-  $('#q').addEventListener('input',e=>{S.q=e.target.value;renderList()});
-  document.addEventListener('click',e=>{
-    const b=e.target.closest('[data-act]');if(!b)return;
-    const act=b.dataset.act,id=+b.dataset.id,v=b.dataset.v;
-    if(act==='nav')setTab(v);
-    else if(act==='gear'){S.settingsOpen=true;renderSettings()}
-    else if(act==='gearclose'){S.settingsOpen=false;renderSettings()}
-    else if(act==='theme'){applyTheme(v);renderSettings();refresh()}
-    else if(act==='retry')load();
-    else if(act==='menu'){S.anim=true;S.menu=S.menu===b.dataset.k?'':b.dataset.k;renderList()}
-    else if(act==='pick'){if(S.menu==='field'){S.f.field=v;S.f.sub=''}else S.f[S.menu]=v;S.menu='';renderList()}
-    else if(act==='subf'){S.f.sub=v;S.menu='';renderList()}
-    else if(act==='sort'){S.sort=v;renderList()}
-    else if(act==='reset'){S.q='';$('#q').value='';S.f={field:'',sub:'',elig:'',diff:''};S.menu='';renderList()}
-    else if(act==='quick'){S.q='';$('#q').value='';S.f={field:v||'',sub:'',elig:'',diff:''};setTab('list')}
-    else if(act==='cmpmode'){S.cmp.on=!S.cmp.on;S.cmp.ids=[];renderList()}
-    else if(act==='cmpopen'){if(S.cmp.ids.length===2){S.cmp.open=true;renderCmp()}}
-    else if(act==='cmpclose'){S.cmp.open=false;renderCmp()}
-    else if(act==='open'){
-      if(S.cmp.on&&S.tab==='list'){const idx=S.cmp.ids.indexOf(id);if(idx>=0)S.cmp.ids.splice(idx,1);else if(S.cmp.ids.length<2)S.cmp.ids.push(id);renderList();return}
-      S.modal={id,tab:'info'};renderModal()
-    }
-    else if(act==='close'){S.modal=null;renderModal();refresh()}
-    else if(act==='dtab'){if(S.modal){S.modal.tab=v;renderModal()}}
-    else if(act==='round'){if(S.modal){S.modal.roundId=b.value;renderModal()}}
-    else if(act==='save'){
-      const c=byId(S.modal.id),rs=c.rounds.filter(r=>dd(r.examDate)>=0),rid=S.modal.roundId||(rs[0]?.roundId);
-      const token=rid?`${c.id}:${rid}`:`${c.id}:none`;
-      const T=getT().filter(x=>tId(x)!==c.id);T.push(token);setT(T);
-      const st=getS();if(!st[c.id]){st[c.id]='준비중';setS(st)}
-      toast('목표에 등록했어요');refresh()
-    }
-    else if(act==='unsave'){
-      const id0=S.modal.id;setT(getT().filter(x=>tId(x)!==id0));
-      toast('목표 등록을 취소했어요');refresh()
-    }
-    else if(act==='del'){setT(getT().filter(x=>tId(x)!==id));refresh()}
-    else if(act==='resetAll'){if(confirm('등록한 목표 D-Day를 모두 초기화할까요?')){setT([]);refresh()}}
-    else if(act==='mysum'){S.my=v;S.delMode=false;S.delSel=[];renderMy()}
-    else if(act==='status'){const st=getS();st[id]=v;setS(st);if(v==='합격'){const dt=nGet('certDates');dt[id]=isoOff(0);nSet('certDates',dt)}renderMy()}
-    else if(act==='delmode'){S.delMode=true;S.delSel=[];renderMy()}
-    else if(act==='delcancel'){S.delMode=false;S.delSel=[];renderMy()}
-    else if(act==='selone'){if(b.checked){if(!S.delSel.includes(id))S.delSel.push(id)}else S.delSel=S.delSel.filter(x=>x!==id);renderMy()}
-    else if(act==='selall'){const st=getS(),GRP=S.my==='pass'?'합격':'준비중',ids=Object.keys(st).map(Number).filter(byId).filter(x=>st[x]===GRP);S.delSel=b.checked?ids:[];renderMy()}
-    else if(act==='delsel'){const st=getS();S.delSel.forEach(x=>delete st[x]);setS(st);S.delMode=false;S.delSel=[];refresh()}
-    else if(act==='rectab'){S.recTab=v;renderRec()}
-    else if(act==='age'){S.age=+b.dataset.i;renderRec()}
-    else if(act==='pkadd'){
-      const i=+b.dataset.i,p=PK[i];if(!p)return;
-      const T=getT(),st=getS();
-      p.ids.forEach(cid=>{const c=byId(cid);if(!c)return;if(!T.some(x=>tId(x)===cid)){const r=nextR(c);T.push(r?`${cid}:${r.roundId}`:`${cid}:none`)}if(!st[cid])st[cid]='준비중'});
-      setT(T);setS(st);pkMark('j'+i);refresh()
-    }
-    else if(act==='ageadd'){
-      const i=+b.dataset.i,a=AGES[i];if(!a)return;
-      const T=getT(),st=getS();
-      a.it.forEach(([cid])=>{const c=byId(cid);if(!c)return;if(!T.some(x=>tId(x)===cid)){const r=nextR(c);T.push(r?`${cid}:${r.roundId}`:`${cid}:none`)}if(!st[cid])st[cid]='준비중'});
-      setT(T);setS(st);pkMark('a'+i);refresh()
-    }
-    else if(act==='mypk'){const k=b.dataset.i,cl=S.myPkClosed||[];S.myPkClosed=cl.includes(k)?cl.filter(x=>x!==k):[...cl,k];renderMy()}
-    else if(act==='synctog'){S.syncOpen=!S.syncOpen;renderMy()}
-    else if(act==='ckadd'){const inp=$('#ckn'),t=inp?.value.trim();if(!t||!S.modal)return;const all=nGet('certNotes'),nt=all[S.modal.id]||{};nt.items=[...(nt.items||[]),{t,d:false}];all[S.modal.id]=nt;nSet('certNotes',all);renderModal()}
-    else if(act==='cktog'){if(!S.modal)return;const i=+b.dataset.i,all=nGet('certNotes'),nt=all[S.modal.id]||{};if(nt.items?.[i])nt.items[i].d=!nt.items[i].d;all[S.modal.id]=nt;nSet('certNotes',all);renderModal()}
-    else if(act==='ckdel'){if(!S.modal)return;const i=+b.dataset.i,all=nGet('certNotes'),nt=all[S.modal.id]||{};if(nt.items)nt.items.splice(i,1);all[S.modal.id]=nt;nSet('certNotes',all);renderModal()}
-  });
-  document.addEventListener('input',e=>{
-    const k=e.target.dataset?.note;if(!k||!S.modal)return;
-    const all=nGet('certNotes'),nt=all[S.modal.id]||{};nt[k]=e.target.value;all[S.modal.id]=nt;nSet('certNotes',all);
-  });
-  setTab('home');
-  load();
-}
-document.addEventListener('DOMContentLoaded',init);
+document.addEventListener('click',e=>{const b=e.target.closest('[data-act]');if(!b)return;const a=b.dataset.act,d=b.dataset;
+  if(b.type!=='radio'&&b.tagName==='INPUT')return;
+  switch(a){
+  case'nav':nav(d.v);break;
+  case'quick':S.f.field=d.v;S.f.sub='';S.menu='';if(d.keep==='0')S.q='',$('#q').value='';nav('list');renderList();break;
+  case'top':S.anim=S.f.field!==d.v&&!!d.v;S.f.field=d.v;S.f.sub='';S.menu='';renderList();break;
+  case'subf':S.f.sub=d.v;S.menu='';renderList();break;
+  case'menu':S.anim=S.menu!==d.k;S.menu=S.menu===d.k?'':d.k;renderList();break;
+  case'pick':if(S.menu==='field'){S.f.field=d.v;S.f.sub='';if(!d.v)S.menu=''}else{S.f[S.menu]=d.v;S.menu=''}renderList();break;
+  case'clear':S.f[d.k]='';if(d.k==='field')S.f.sub='';renderList();break;
+  case'reset':S.f={field:'',sub:'',elig:'',diff:''};S.q='';$('#q').value='';S.menu='';renderList();break;
+  case'sort':S.sort=d.v;renderList();break;
+  case'open':if(S.cmp.on&&S.tab==='list'){const id=+d.id,a=S.cmp.ids;S.cmp.ids=a.includes(id)?a.filter(x=>x!==id):[...a,id].slice(-2);renderList();break}S.modal={id:+d.id,roundId:null};S.toast='';renderModal();break;
+  case'gear':S.settings=true;renderSettings();break;
+  case'setclose':S.settings=false;renderSettings();break;
+  case'theme':applyTheme(d.v);renderSettings();break;
+  case'ckadd':{const v=($('#ckn').value||'').trim();if(v){const a=nGet('certNotes'),n=a[S.modal.id]||{};n.items=[...(n.items||[]),{t:v,d:false}];a[S.modal.id]=n;nSet('certNotes',a);renderModal()}break}
+  case'cktog':case'ckdel':{const a=nGet('certNotes'),n=a[S.modal.id]||{items:[]},i=+d.i;n.items=n.items||[];if(b.dataset.act==='cktog')n.items[i].d=!n.items[i].d;else n.items.splice(i,1);a[S.modal.id]=n;nSet('certNotes',a);renderModal();break}
+  case'mysum':S.my=d.v;S.delMode=false;S.delSel=[];renderMy();break;
+  case'synctog':S.syncOpen=!S.syncOpen;renderMy();break;
+  case'mypk':{const o=S.myPkClosed||[],i=d.i;S.myPkClosed=o.includes(i)?o.filter(x=>x!==i):[...o,i];renderMy();break}
+  case'pktog':{const o=S.pkOpen||[],i=+d.i;S.pkOpen=o.includes(i)?o.filter(x=>x!==i):[...o,i];renderRec();break}
+  case'pkone':{const id=+d.id,c=byId(id),T=getT(),st=getS();if(c&&!T.some(x=>tId(x)===id)){const nr=nextR(c);T.push(id+':'+(nr?nr.roundId:'none'));setT(T)}if(!st[id]){st[id]='준비중';setS(st)}refresh();break}
+  case'rectab':S.recTab=d.v;renderRec();break;
+  case'agepick':S.age=+d.i;renderRec();break;
+  case'agadd':{const g=AGES[S.age],T=getT(),st=getS();pkMark('a'+S.age);g.it.forEach(([id])=>{const c=byId(id);if(!c)return;if(!T.some(x=>tId(x)===id)){const nr=nextR(c);T.push(id+':'+(nr?nr.roundId:'none'))}if(!st[id])st[id]='준비중'});setT(T);setS(st);refresh();break}
+  case'cmpmode':S.cmp.on=!S.cmp.on;S.cmp.ids=[];renderList();break;
+  case'cmpopen':S.sheet={t:'cmp'};renderSheet();break;
+  case'sheetclose':S.sheet=null;renderSheet();break;
+  case'pkadd':{const p=PK[+d.i],T=getT(),st=getS();pkMark('j'+d.i);p.ids.forEach(id=>{const c=byId(id);if(!c)return;if(!T.some(x=>tId(x)===id)){const nr=nextR(c);T.push(id+':'+(nr?nr.roundId:'none'))}if(!st[id])st[id]='준비중'});setT(T);setS(st);refresh();break}
+  case'validsave':{const v=($('#vdate')||{}).value;if(v){const a=nGet('certDates');a[S.sheet.id]=v;nSet('certDates',a)}S.sheet=null;renderSheet();renderMy();break}
+  case'dtab':S.modal.tab=d.v;renderModal();break;
+  case'close':S.modal=null;S.toast='';renderModal();break;
+  case'save':{save();toast(nextR(byId(S.modal.id))?'목표 D-Day로 저장되었습니다':'목표로 저장했어요 · 응시일은 나중에 정할 수 있어요');renderModal();refresh();break}
+  case'syncCreate':window.PassPickSync?.createNewCode();break;
+  case'syncJoin':{const code=prompt('다른 기기에서 발급받은 6자리 연동 코드를 입력하세요:');if(code)window.PassPickSync?.connectWithCode(code);break}
+  case'syncPull':window.PassPickSync?.pull().then(ok=>{if(ok)alert('최신 클라우드 데이터를 불러왔습니다.')});break;
+  case'syncDisconnect':window.PassPickSync?.disconnect();break;
+  case'unsave':{const id=S.modal.id;setT(getT().filter(s=>tId(s)!==id));toast('등록이 취소되었습니다');renderModal();refresh();break}
+  case'del':setT(getT().filter(s=>tId(s)!==+d.id));renderMy();renderHome();break;
+  case'resetAll':if(confirm('등록된 목표 D-Day를 모두 삭제할까요?')){setT([]);refresh()}break;
+  case'mytab':S.my=d.v;S.delMode=false;S.delSel=[];renderMy();break;
+  case'delmode':S.delMode=true;S.delSel=[];renderMy();break;
+  case'delcancel':S.delMode=false;S.delSel=[];renderMy();break;
+  case'delsel':{const n=S.delSel.length;if(n&&confirm('선택한 '+n+'개 자격증의 취득 상태를 삭제할까요?')){const st=getS();S.delSel.forEach(id=>delete st[id]);setS(st);S.delMode=false;S.delSel=[];toast(n+'개의 취득 상태가 삭제되었습니다');renderMy()}break}
+  case'status':{const st=getS(),was=st[d.id];if(d.v==='합격'&&was!=='합격'&&VALID[d.id]){S.sheet={t:'valid',id:+d.id};renderSheet()}st[d.id]=d.v;setS(st);const bx=b.getBoundingClientRect();renderMy();if(d.v==='합격'&&was!=='합격')celebrate(bx.left+bx.width/2,bx.top+bx.height/2);break}
+  case'retry':load();break;
+  case'demoErr':S.failOnce=true;load();break;
+  case'resetData':if(confirm('저장된 목표 D-Day와 취득 상태를 모두 지울까요?')){setT([]);setS({});refresh();renderModal()}break}});
+
+document.addEventListener('change',e=>{const t=e.target;
+  if(t.dataset&&t.dataset.act==='selall'){const ids=Object.keys(getS()).map(Number).filter(byId);S.delSel=t.checked?ids:[];renderMy();return}
+  if(t.dataset&&t.dataset.act==='selone'){const id=+t.dataset.id;S.delSel=t.checked?[...new Set([...S.delSel,id])]:S.delSel.filter(x=>x!==id);renderMy();return}
+  if(e.target.name==='rd'){const m=S.modal,c=byId(m.id);m.roundId=e.target.value;m.custom=null;
+  if(getT().some(s=>tId(s)===c.id)){save();toast('목표 회차가 변경되었습니다');refresh()}renderModal()}});
+
+document.addEventListener('input',e=>{const t=e.target;if(t.dataset&&t.dataset.note&&S.modal){const a=nGet('certNotes'),n=a[S.modal.id]||{};n[t.dataset.note]=t.value;a[S.modal.id]=n;nSet('certNotes',a)}});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&S.settings){S.settings=false;renderSettings();return}if(e.key==='Escape'&&S.modal){S.modal=null;renderModal()}});
+
+// pages/ 폴더의 화면 HTML을 불러온 뒤 앱을 시작합니다. (home → v-home, search → v-list, my → v-my)
+const THEMES={mint:{n:'민트',d:'부드러운 청록 + 코랄 포인트'},green:{n:'그린',d:'진하고 안정적인 딥 그린'},blue:{n:'블루',d:'코발트 블루 + 차콜'}};
+const getTheme=()=>{try{return localStorage.getItem('theme')}catch(e){return null}};
+function applyTheme(t){if(!THEMES[t])t='mint';document.documentElement.dataset.theme=t;try{localStorage.setItem('theme',t)}catch(e){}const m=document.querySelector('meta[name=theme-color]');if(m)m.content=t==='green'?'#F7FAFC':t==='blue'?'#F5F7FA':'#F7FAFA'}
+applyTheme(getTheme());
+function renderSettings(){const el=$('#settings');if(!S.settings){el.innerHTML='';return}const cur=document.documentElement.dataset.theme;
+  el.innerHTML=`<div class="dp st" role="dialog" aria-label="설정"><div class="dp-top"><button data-act="setclose" aria-label="뒤로"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button></div>
+  <div class="st-b"><h2>설정</h2><div class="dc"><b class="dh">테마 색상</b>${Object.entries(THEMES).map(([k,v])=>`<button class="th-o ${cur===k?'on':''}" data-act="theme" data-v="${k}"><span class="th-sw th-${k}"><i></i><i></i><i></i></span><span class="th-t"><b>${v.n}</b><small>${v.d}</small></span><span class="th-c">${cur===k?'<svg viewBox="0 0 24 24"><path d="M6 12.5l4 4 8-9"/></svg>':''}</span></button>`).join('')}</div></div></div>`}
+function renderSheet(){const el=$('#cmp');const sh=S.sheet;if(!sh){el.innerHTML='';return}
+  if(sh.t==='cmp'){const [a,b]=S.cmp.ids.map(byId),nx=c=>{const r=nextR(c);return r?r.examDate+' ('+D(dd(r.examDate))+')':'일정 미확인'};
+    const rows=[['분야',c=>c.field],['응시료',c=>won(c.fee)],['난이도',c=>'●'.repeat(c.difficulty||0)+'○'.repeat(3-(c.difficulty||0))],['다음 시험일',nx],['응시 자격',c=>c.eligibility]];
+    el.innerHTML=`<div class="ov" data-act="sheetclose"></div><div class="sheet2"><div class="s2h"><b>자격증 비교</b><button class="chip" data-act="sheetclose">닫기 ✕</button></div><table class="cmpt"><thead><tr><th></th><th>${a.name}</th><th>${b.name}</th></tr></thead><tbody>${rows.map(([l,f])=>`<tr><th>${l}</th><td>${f(a)}</td><td>${f(b)}</td></tr>`).join('')}</tbody></table></div>`}
+  else{const c=byId(sh.id);el.innerHTML=`<div class="ov" data-act="sheetclose"></div><div class="sheet2"><div class="s2h"><b>취득일 입력</b><button class="chip" data-act="sheetclose">나중에</button></div><p class="dn">${c.name}은(는) 유효기간이 ${VALID[c.id]}년이에요. 취득일을 입력하면 만료 예정일과 D-Day를 계산해 드려요.</p><div class="md-row" style="display:flex;gap:8px;margin-top:12px"><input type="date" id="vdate" max="${isoOff(0)}" aria-label="취득일"><button class="btn pr" data-act="validsave">저장</button></div></div>`}}
+const PAGES=['home','search','rec','my'];
+async function loadPages(){
+  const parts=await Promise.all(PAGES.map(async n=>{const r=await fetch('pages/'+n+'.html');if(!r.ok)throw new Error(n+' '+r.status);return r.text()}));
+  $('#pages').innerHTML=parts.join('')}
+loadPages().then(()=>{
+  $('#q').addEventListener('input',e=>{S.q=e.target.value;if(S.status==='ready')renderList()});
+  nav('home');load();
+  window.PassPickSync?.init()
+}).catch(()=>{$('#pages').innerHTML='<section class="view"><div class="box"><div class="t">화면 파일(pages/)을 불러오지 못했습니다</div><p class="sub" style="margin:8px 0">index.html을 더블클릭해서 열면 보안 때문에 pages/ 폴더를 읽을 수 없습니다. project 폴더에서 <b>python3 -m http.server 8000</b> 실행 후 <b>http://localhost:8000</b> 으로 열어 주세요. (GitHub Pages에서는 그대로 동작합니다.)</p></div></section>'});
+
+// 합격 축하: 눌린 위치에서 색종이가 터지고 축하 문구가 잠깐 떠오릅니다.
+function celebrate(x,y){if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;const app=document.querySelector('.app'),r=app.getBoundingClientRect(),L=document.createElement('div');L.className='cf';
+  const CT={mint:['#6FB6BA','#8FCBCE','#F89494'],green:['#2E6E5F','#4A8576','#B7DCD3'],blue:['#4169E1','#547CE8','#7895E8']};const C=CT[getTheme()]||CT.mint;
+  for(let i=0;i<28;i++){const a=Math.random()*Math.PI*2,v=60+Math.random()*110,e=document.createElement('i');e.style.cssText=`left:${x-r.left}px;top:${y-r.top}px;background:${C[i%C.length]};--dx:${Math.cos(a)*v}px;--dy:${Math.sin(a)*v-70}px;--rot:${Math.random()*720-360}deg;animation-delay:${Math.random()*.08}s`;if(i%3===0)e.style.borderRadius='50%';L.appendChild(e)}
+  const m=document.createElement('div');m.className='cf-msg';m.textContent='합격 축하해요! 🎉';L.appendChild(m);app.appendChild(L);setTimeout(()=>L.remove(),2000)}
+// D-Day 카드 터치 리플
+document.addEventListener('pointerdown',e=>{const h=e.target.closest('.box.hero');if(!h||matchMedia('(prefers-reduced-motion: reduce)').matches)return;const r=h.getBoundingClientRect(),d=Math.max(r.width,r.height)*2.2,s=document.createElement('span');s.className='rip';s.style.cssText=`left:${e.clientX-r.left}px;top:${e.clientY-r.top}px;width:${d}px;height:${d}px`;h.appendChild(s);s.addEventListener('animationend',()=>s.remove())});

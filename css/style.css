@@ -973,3 +973,12 @@ body,.app,.view,#v-home,#v-my,#v-list,.sheet,.bar,.top{background:var(--bg)!impo
 #cmp .cmpt{font-size:15px;table-layout:fixed}#cmp .cmpt th,#cmp .cmpt td{padding:16px 4px;line-height:1.45;word-break:keep-all;overflow-wrap:break-word}
 #cmp .cmpt thead th{font-size:14.5px;letter-spacing:-.02em;line-height:1.35}
 #cmp .cmpt tbody th{width:60px;font-size:13px;white-space:nowrap}
+
+/* 비교 시트: 두 자격증 열 사이 간격 */
+#cmp .cmpt th,#cmp .cmpt td{padding-left:12px;padding-right:12px}
+#cmp .cmpt tbody th,#cmp .cmpt thead th:first-child{padding-left:4px;padding-right:8px}
+#cmp .cmpt td+td,#cmp .cmpt thead th+th+th{border-left:1px solid var(--line)}
+#cmp .cmpt thead th:first-child,#cmp .cmpt tbody th{width:74px}
+#cmp .cmpt th,#cmp .cmpt td{padding-left:10px;padding-right:10px}
+#cmp .cmpt tbody th,#cmp .cmpt thead th:first-child{padding-left:2px;padding-right:4px}
+#cmp .cmpt thead th{font-size:14px;letter-spacing:-.03em}

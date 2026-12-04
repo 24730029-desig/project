@@ -967,3 +967,9 @@ body,.app,.view,#v-home,#v-my,#v-list,.sheet,.bar,.top{background:var(--bg)!impo
 .brand { display: inline-flex; align-items: center; gap: 7px; }
 .brand-logo { width: 25px; height: 27px; flex: 0 0 auto; }
 .brand-logo path { transition: fill 0.25s ease; }
+/* 비교 시트 확대 */
+#cmp .sheet2{max-height:92%;padding:22px 16px calc(26px + env(safe-area-inset-bottom));border-radius:28px 28px 0 0}
+#cmp .s2h{margin-bottom:14px}#cmp .s2h b{font-size:22px}
+#cmp .cmpt{font-size:15px;table-layout:fixed}#cmp .cmpt th,#cmp .cmpt td{padding:16px 4px;line-height:1.45;word-break:keep-all;overflow-wrap:break-word}
+#cmp .cmpt thead th{font-size:14.5px;letter-spacing:-.02em;line-height:1.35}
+#cmp .cmpt tbody th{width:60px;font-size:13px;white-space:nowrap}

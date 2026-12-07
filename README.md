@@ -243,3 +243,5 @@ service cloud.firestore {
 2. **GitHub Pages:** 저장소 루트에 `index.html`, `css/`, `data/`, `js/`, `pages/`가 함께 있도록 올리면 그대로 동작합니다.
 
 > 일정 데이터를 고쳤다면 `node data/sync.js`로 `certificates.json`을 `certificates.js`에 반영합니다.
+>
+> 

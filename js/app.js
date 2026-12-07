@@ -28,7 +28,7 @@ const esc=t=>String(t==null?'':t).replace(/[&<>"]/g,m=>({'&':'&amp;','<':'&lt;',
 const nGet=k=>{try{return JSON.parse(localStorage.getItem(k))||{}}catch(e){return {}}};
 const nSet=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}};
 const VALID={51:2,56:2}; // 유효기간(년) — 미리보기용 예시값, 출처 확인 후 확정 필요
-const PK=[{n:'공기업 사무직 필수 세트',d:'컴활 + 한국사 + 토익',ids:[31,152,51]},{n:'데이터 분석 입문 세트',d:'SQLD + ADsP + 빅데이터분석기사',ids:[21,23,25]}];
+const PK=[{n:'공기업 사무직 필수 세트',d:'컴활 + 한국사 + 토익',ids:[31,152,51]},{n:'데이터 분석 입문 세트',d:'SQLD + ADsP + 빅데이터분석기사',ids:[21,23,25]},{n:'IT 개발자 취업 세트',d:'정보처리기사 + SQLD + 리눅스마스터 2급',ids:[1,21,20]},{n:'정보보안·네트워크 세트',d:'정보보안기사 + 정보통신기사 + 네트워크관리사 2급',ids:[7,9,18]},{n:'회계·재무 직무 세트',d:'전산회계 1급 + 전산세무 2급 + 재경관리사',ids:[190,189,185]},{n:'디자인·콘텐츠 세트',d:'GTQ 포토샵 1급 + GTQi 일러스트 1급 + 웹디자인개발기능사',ids:[41,43,35]},{n:'영어 면접·어학 세트',d:'토익 + 토익스피킹 + OPIc',ids:[51,52,56]},{n:'ERP·사무 자동화 세트',d:'ERP 회계 2급 + ERP 인사 2급 + MOS Excel Expert',ids:[215,213,295]}];
 const addYears=(iso,n)=>{const d=new Date(iso+'T00:00:00');d.setFullYear(d.getFullYear()+n);return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')};
 const AGES=[
  {k:'10대',n:'10대 · 고등학생',d:'진로 탐색과 생활기록부에 도움이 되는 입문 자격증',it:[[31,'기초 사무능력, 가장 많이 시작하는 자격증'],[152,'한국사 기본 소양, 입시·진학에 활용'],[41,'디자인 입문, 포트폴리오에 도움'],[3,'IT 진로를 고민한다면 첫 국가기술자격']]},
